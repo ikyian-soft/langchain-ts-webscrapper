@@ -1,0 +1,25 @@
+{
+  "name": "js-webscrapper",
+  "version": "1.0.0",
+  "description": "Spike on webscrapper implementation using LangChain RecursiveUrlLoader",
+  "license": "ISC",
+  "author": "Iurii Kyian",
+  "type": "module",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p ./tsconfig.json",
+    "start": "node dist/main.js",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@langchain/community": "^1.0.7",
+    "@langchain/core": "^1.1.4",
+    "@types/html-to-text": "^9.0.4",
+    "@types/node": "^24.10.2",
+    "html-to-text": "^9.0.5",
+    "jsdom": "^27.0.1",
+    "rimraf": "^6.1.2"
+  }
+}

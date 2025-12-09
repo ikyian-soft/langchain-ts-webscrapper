@@ -1,0 +1,7 @@
+name: js-web-scrapper-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - nodejs=24.10
+  - typescript=5.9.3

@@ -1,0 +1,4 @@
+*-lock.json
+dist/
+node_modules/
+docs*.json
